@@ -1,0 +1,164 @@
+[
+  {
+    "domain": ".vfsglobal.com",
+    "expiry": 1800138031,
+    "httpOnly": false,
+    "name": "_ga_Z8LKRKHHG4",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GS2.1.s1765577959$o1$g1$t1765578031$j60$l0$h0"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "expiry": 1765664391,
+    "httpOnly": true,
+    "name": "lt_sn",
+    "path": "/",
+    "sameSite": "Strict",
+    "secure": true,
+    "value": "5809ec9d-adf5-4881-ab38-026484b6d8b6"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "expiry": 1797113964,
+    "httpOnly": true,
+    "name": "cf_clearance",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "3xKhBOZ8DgeV0daGLN8QcTAw_1XfnuIntekKOk_690c-1765577964-1.2.1.1-WIXvxpRgmfEkHqT0knMPpBgHypn0iaW3rPJjY0dEgxkB_GGeK9y44cTsINtQSy87sh.wT8jcCbXbA_3MtUZTy1NXmeeucKJpNTTWPpQv8J.Ef7bjuKGaiv9gfTavoSepOgooepnXzBFXYuCU8eX7OYYxj7NQkduJs0u01109NByA5p4fIJo.mxFx11zKpQ4DqCSde.eHkPNEpAeph1aC0zK.2t4AHZT..UgyqRy3hGbPa.64vw5vYdliQCHYsxZJ"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "httpOnly": false,
+    "name": "rxVisitor",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "1765577949068V368JEOSCQJ0VFRFSMONB7T98LCH569E"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "expiry": 1800137959,
+    "httpOnly": false,
+    "name": "_ga",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GA1.1.1503385461.1765577960"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "expiry": 1773353993,
+    "httpOnly": false,
+    "name": "_gcl_au",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "1.1.1174034383.1765577994"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "httpOnly": false,
+    "name": "_sz_739498",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "ebeff96ab7917bb2d472fe2aad3f36e9"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "httpOnly": true,
+    "name": "_cfuvid",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "JJBzP7Q1jrOYJvMEzRFM37naB8.3tstITEbkOah9HRk-1765577945790-0.0.1.1-604800000"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "expiry": 1797113958,
+    "httpOnly": false,
+    "name": "OptanonConsent",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "isGpcEnabled=0&datestamp=Sat+Dec+13+2025+02%3A19%3A18+GMT%2B0400+(Gulf+Standard+Time)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=eb953c9a-d4f8-4b6d-8824-37099e653ede&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0003%3A1%2CC0002%3A1%2CC0004%3A1&intType=1"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "expiry": 1797113958,
+    "httpOnly": false,
+    "name": "OptanonAlertBoxClosed",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "2025-12-12T22:19:18.853Z"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "httpOnly": false,
+    "name": "_sz_3eb770",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "loaded"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "httpOnly": false,
+    "name": "rxvt",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "1765579749069|1765577949069"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "expiry": 1773353994,
+    "httpOnly": false,
+    "name": "_fbp",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "fb.1.1765577994300.914712664499601547"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "httpOnly": false,
+    "name": "_sz_c57861",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "fd40003656a1cbdeb3c7cc0ae8532d88c5803be9"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "httpOnly": false,
+    "name": "dtPC",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "-10$377949046_768h1p-10$378032082_344h1vRCFJKPMAQMAGKHDOSKTNRDNFNCANACNL-0"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "expiry": 1765579745,
+    "httpOnly": true,
+    "name": "__cf_bm",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "Fwsya9eF0QthI3VpnkcEoQ7EPA4k0jPRfjujnyTCkbE-1765577945-1.0.1.1-qf5jgUfeEOPWjQBwq9bVm3T7LrVnyLNdo_Cv7tbyAf3S.vmZ5xT3hJHe2jKWolvNAabKT8.jafIuaF6vDXnYAL1TyIpTv6Ilnf3T.aW9s3s"
+  },
+  {
+    "domain": ".vfsglobal.com",
+    "httpOnly": false,
+    "name": "dtCookie",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "-10$7EJD8F61NJGA9NBNSMEB9QA18L0QF77R"
+  }
+]
